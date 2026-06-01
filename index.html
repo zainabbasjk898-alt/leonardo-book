@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>میری سادہ ویب سائٹ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ہیڈر/ نیویگیشن -->
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">میری سائٹ</h1>
+      <nav aria-label="Primary" class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#videos">ویڈیوز</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- مین باڈی -->
+  <main id="home" class="container">
+    
+    <!-- ہیرو سیکشن -->
+    <section class="hero">
+      <h2>خوش آمدید! یہ میری سادہ ویب سائٹ ہے</h2>
+      <p>ہمارے اعلیٰ معیار کی ویڈیوز اور خدمات سے اپنے کاروبار کو آگے بڑھائیں</p>
+      <a href="#videos" class="btn">ویڈیوز دیکھیں</a>
+    </section>
+
+    <!-- ویڈیوز سیکشن -->
+    <section id="videos" class="videos-section">
+      <h2>ہماری ویڈیوز</h2>
+      <p class="section-subtitle">اپنے کاروبار کو سفل بنانے کے لیے ہماری ویڈیوز دیکھیں</p>
+      
+      <div class="videos-grid">
+        <!-- ویڈیو 1 -->
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe width="100%" height="300" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <h3>ویڈیو 1</h3>
+          <p>ہماری سروس کا تعارف اور فوائل</p>
+        </div>
+
+        <!-- ویڈیو 2 -->
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe width="100%" height="300" src="https://www.youtube.com/embed/9bZkp7q19f0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <h3>ویڈیو 2</h3>
+          <p>کامیابی کی کہانیاں اور نتائج</p>
+        </div>
+
+        <!-- ویڈیو 3 -->
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe width="100%" height="300" src="https://www.youtube.com/embed/ZZ5yWr_KwVQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <h3>ویڈیو 3</h3>
+          <p>مزید تفصیلات اور اہم معلومات</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About سیکشن -->
+    <section id="about" class="card">
+      <h3>ہمارے بارے میں</h3>
+      <p>یہ حصہ آپ کی ویب سائٹ کا تعارف ہے۔ ہمیں اپنے کلائنٹس کی کامیابی میں مدد کرنا بہترین لگتا ہے۔</p>
+      <p>ہماری ٹیم تجربہ کار پروفیشنلز پر مشتمل ہے جو آپ کے بزنس کو اگلی سطح پر لے جانے کے لیے کام کرتے ہیں۔</p>
+    </section>
+
+    <!-- Services سیکشن -->
+    <section id="services" class="card">
+      <h3>ہماری خدمات</h3>
+      <ul class="services-list">
+        <li>✓ ویڈیو مارکیٹنگ اور پروموشن</li>
+        <li>✓ ڈیجیٹل بزنس سلوشن</li>
+        <li>✓ کسٹمر سپورٹ اور رہنمائی</li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="card contact-card">
+      <h3>ہمسے رابطہ کریں</h3>
+      <p>آپ کے کاروبار کو بہتر بنانے میں ہمیں مدد کرنے دیں</p>
+      
+      <div class="contact-info">
+        <p><strong>مالک:</strong> Zain Khan</p>
+        <p><strong>فون:</strong> <a href="tel:+923102683351">0310-2683351</a></p>
+      </div>
+
+      <form id="contactForm" action="#" method="post" novalidate>
+        <label for="name">آپ کا نام</label>
+        <input type="text" id="name" name="name" placeholder="نام درج کریں" required />
+        
+        <label for="email">ای میل</label>
+        <input type="email" id="email" name="email" placeholder="ای میل درج کریں" required />
+        
+        <label for="phone">فون نمبر</label>
+        <input type="tel" id="phone" name="phone" placeholder="فون نمبر درج کریں" />
+        
+        <label for="message">پیغام</label>
+        <textarea id="message" name="message" rows="4" placeholder="اپنا پیغام لکھیں..." required></textarea>
+        
+        <button type="submit" class="btn btn-primary">پیغام بھیجیں</button>
+      </form>
+      <p id="formStatus" class="hidden" aria-live="polite"></p>
+    </section>
+
+  <!-- فوٹر -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 میری سائٹ. All rights reserved.</p>
+      <p>مالک/Owner: <strong>Zain Khan</strong> | فون: <a href="tel:+923102683351">0310-268-3351</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html><video controls width="640" poster="images/cover.jpg">
+  <source src="videos/intro.mp4" type="video/mp4">
+  <source src="videos/intro.webm" type="video/webm">
+
+</video>
+
+
